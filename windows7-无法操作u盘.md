@@ -8,4 +8,4 @@
 
 3、找到两个“All removable storage(所有可移动存储)”，点击打开后，选择“Disabled”（禁用）。还有3个"removable disks"(可移动磁盘)，也是选择“Disabled”（禁用）。
 
-![](https://github.com/pillarguo/suibi/blob/main/Capture.PNG)
+![](Capture.PNG)
